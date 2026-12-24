@@ -1,5 +1,7 @@
-# ViEdit AI · Ứng dụng biên tập
+# ViEdit AI · Frontend
 
-Thành viên D phụ trách giao diện Streamlit trong `ui/`, kết nối các thành phần trong `service/`, theo dõi tiến độ trong `jobs/` và lưu phiên bản SQLite trong `db/`. Đặt tệp cơ sở dữ liệu cục bộ ngoài mã nguồn.
+Giao diện Streamlit cho người biên tập và người chấm. Thư mục `ui/` dành cho các màn hình nhập tệp, so sánh bản dịch, chấm mù và xuất kết quả. Thư mục `api_client/` dành cho kết nối với backend.
 
-Kho này được gắn ở `editor/` trong ViEdit AI. Kiểm tra từ thư mục gốc của dự án bằng Python 3.13 với `python -c "import editor.ui, editor.service, editor.jobs, editor.db"`.
+Frontend chỉ nhận dữ liệu cần hiển thị. Khóa nhà cung cấp AI, cơ sở dữ liệu và trọng số mô hình thuộc các thành phần phía máy chủ.
+
+Dùng Python 3.13 và `python -m pip install -r requirements.txt` trong kho này. Sau khi hoàn thành D13, chạy `python -m streamlit run app.py`.

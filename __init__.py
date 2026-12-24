@@ -1,1 +1,1 @@
-"""Giao diện và dịch vụ biên tập của ViEdit AI."""
+"""Giao diện biên tập và chấm mù của ViEdit AI."""
